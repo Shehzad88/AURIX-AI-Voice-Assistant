@@ -1,0 +1,16 @@
+# Exact Windows master-volume read/set and mute controls
+pycaw
+
+# Search YouTube and resolve a result to an official video page
+yt-dlp
+
+# Visible persistent browser sessions and DOM-based page controls
+playwright
+# Read common office and PDF documents locally
+pypdf
+python-docx
+openpyxl
+python-pptx
+
+# Computer-state monitoring (CPU, RAM, disk, battery, running processes)
+psutil

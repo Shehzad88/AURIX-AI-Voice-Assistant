@@ -1,0 +1,2 @@
+# Optional offline recognizer. Its model downloads on first use.
+faster-whisper

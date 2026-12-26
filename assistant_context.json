@@ -1,0 +1,63 @@
+{
+  "last_search": {
+    "site": "youtube",
+    "query": "mrbeast",
+    "intent": "play"
+  },
+  "last_user_command": "open youtube",
+  "search_page": 1,
+  "previous_user_command": "continue with google",
+  "current_directory": null,
+  "recent_turns": [
+    {
+      "role": "assistant",
+      "text": "Opening LinkedIn."
+    },
+    {
+      "role": "user",
+      "text": "continue with gmail continue with"
+    },
+    {
+      "role": "user",
+      "text": "resume playback"
+    },
+    {
+      "role": "assistant",
+      "text": "I could not control the video. Open a YouTube video in the controlled browser before using YouTube player controls."
+    },
+    {
+      "role": "user",
+      "text": "continue with google"
+    },
+    {
+      "role": "assistant",
+      "text": "Clicked Continue with google."
+    },
+    {
+      "role": "user",
+      "text": "continue with google"
+    },
+    {
+      "role": "assistant",
+      "text": "Clicked Continue with google."
+    },
+    {
+      "role": "assistant",
+      "text": "I couldn't understand after 1 tries. I'll keep listening."
+    },
+    {
+      "role": "assistant",
+      "text": "I couldn't understand after 1 tries. I'll keep listening."
+    },
+    {
+      "role": "user",
+      "text": "open youtube"
+    },
+    {
+      "role": "assistant",
+      "text": "I could not open YouTube in the controlled browser. Navigation did not complete: Page.goto: Target page, context or browser has been closed\nCall log:\n  - navigating to \"https://www.youtube.com/\", waiting until \"domcontentloaded\"\n"
+    }
+  ],
+  "active_site": "linkedin",
+  "active_application": "file explorer"
+}
